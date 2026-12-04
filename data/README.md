@@ -29,7 +29,7 @@
     
     + [BilibiliDown](https://github.com/nICEnnnnnnnLee/BilibiliDown) 
     ![5391 stars](https://img.shields.io/badge/Stars-5391-green)
-    ![460 forks](https://img.shields.io/badge/Forks-460-green)  
+    ![461 forks](https://img.shields.io/badge/Forks-461-green)  
     (GUI-多平台支持) B站 哔哩哔哩 视频下载器。支持稍后再看、收藏夹、UP主视频批量下载|Bilibili Video Downloader 😳
     
     + [BilibiliLiveRecorder](https://github.com/nICEnnnnnnnLee/BilibiliLiveRecorder) 
