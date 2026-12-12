@@ -11,7 +11,7 @@
     
     + [GithubHost](https://github.com/ButterAndButterfly/GithubHost) 
     ![394 stars](https://img.shields.io/badge/Stars-394-green)
-    ![39 forks](https://img.shields.io/badge/Forks-39-green)  
+    ![38 forks](https://img.shields.io/badge/Forks-38-green)  
     提供最新的GithubHost文件，解决github图片无法访问的问题。
     
     + [T-VideoDownloader](https://github.com/ButterAndButterfly/T-VideoDownloader) 
@@ -28,8 +28,8 @@
 + [nICEnnnnnnnLee](https://github.com/nICEnnnnnnnLee) STAR TOP 4
     
     + [BilibiliDown](https://github.com/nICEnnnnnnnLee/BilibiliDown) 
-    ![5398 stars](https://img.shields.io/badge/Stars-5398-green)
-    ![461 forks](https://img.shields.io/badge/Forks-461-green)  
+    ![5400 stars](https://img.shields.io/badge/Stars-5400-green)
+    ![460 forks](https://img.shields.io/badge/Forks-460-green)  
     (GUI-多平台支持) B站 哔哩哔哩 视频下载器。支持稍后再看、收藏夹、UP主视频批量下载|Bilibili Video Downloader 😳
     
     + [BilibiliLiveRecorder](https://github.com/nICEnnnnnnnLee/BilibiliLiveRecorder) 
@@ -43,7 +43,7 @@
     you-live - A live recorder focus on China mainland livestream sites(A站/B站/斗鱼/快手)
     
     + [GithubSoEasy](https://github.com/nICEnnnnnnnLee/GithubSoEasy) 
-    ![128 stars](https://img.shields.io/badge/Stars-128-green)
+    ![129 stars](https://img.shields.io/badge/Stars-129-green)
     ![45 forks](https://img.shields.io/badge/Forks-45-green)  
     使用Cloudflare Workers代理加速Github，不仅仅是下载附件
     
